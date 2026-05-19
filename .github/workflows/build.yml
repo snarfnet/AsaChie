@@ -1,0 +1,33 @@
+name: Build
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          XCODE_PATH=$(ls -d /Applications/Xcode*.app | sort -V | tail -n 1)
+          sudo xcode-select -s "$XCODE_PATH"
+          xcodebuild -version
+          xcrun simctl list runtimes
+
+      - name: Generate Xcode Project
+        run: chmod +x create_xcode_project.sh && bash create_xcode_project.sh
+
+      - name: Build for iOS Simulator
+        run: |
+          xcodebuild build \
+            -project AsaChie.xcodeproj \
+            -scheme AsaChie \
+            -sdk iphonesimulator \
+            -destination "generic/platform=iOS Simulator" \
+            -derivedDataPath "$RUNNER_TEMP/DerivedData" \
+            CODE_SIGNING_ALLOWED=NO

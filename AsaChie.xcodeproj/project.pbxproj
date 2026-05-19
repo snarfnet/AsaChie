@@ -1,0 +1,209 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+        
+        11C2DA1F2DC1E35A2427DC26 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/AsaChieApp.swift"; sourceTree = "<group>"; };
+
+        C03628A2D6994DADE8A6AA73 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Wisdom.swift"; sourceTree = "<group>"; };
+
+        39322226EEC8A1A708FE4C09 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/WisdomViewModel.swift"; sourceTree = "<group>"; };
+
+        B6DFE7EC12B61BAFD12CE393 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Utils/Constants.swift"; sourceTree = "<group>"; };
+
+        BF6091CE472317B7EA2EC479 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/CatalogView.swift"; sourceTree = "<group>"; };
+
+        8D53F84C20094925EEB69021 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/FavoritesView.swift"; sourceTree = "<group>"; };
+
+        DDDCA7C71B2FC32C3D2E33D2 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/MainTabView.swift"; sourceTree = "<group>"; };
+
+        81B77F5B270FBFC9720C6C88 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/SettingsView.swift"; sourceTree = "<group>"; };
+
+        AA2B5679D10F58780850752D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/TodayView.swift"; sourceTree = "<group>"; };
+
+        634F6455B29265F777C8F2A8 = {isa = PBXFileReference; lastKnownFileType = text.json; path = "Data/wisdom_data.json"; sourceTree = "<group>"; };
+
+        
+        1ABB48F58208CE51833C9D06 = {isa = PBXBuildFile; fileRef = 11C2DA1F2DC1E35A2427DC26; };
+
+        E8E4E1D837C221D0CCF52CE6 = {isa = PBXBuildFile; fileRef = C03628A2D6994DADE8A6AA73; };
+
+        24DE464CF3B43B2378E0951B = {isa = PBXBuildFile; fileRef = 39322226EEC8A1A708FE4C09; };
+
+        C46D9B12D51CE626D8FBEBB3 = {isa = PBXBuildFile; fileRef = B6DFE7EC12B61BAFD12CE393; };
+
+        770C84A194C0D0AF4846E440 = {isa = PBXBuildFile; fileRef = BF6091CE472317B7EA2EC479; };
+
+        E6BC3C9B2E47D84CD37C63CE = {isa = PBXBuildFile; fileRef = 8D53F84C20094925EEB69021; };
+
+        BF4F93DE09253E18B8AF6143 = {isa = PBXBuildFile; fileRef = DDDCA7C71B2FC32C3D2E33D2; };
+
+        C76CF81ABFC3C37D56B7AAA1 = {isa = PBXBuildFile; fileRef = 81B77F5B270FBFC9720C6C88; };
+
+        ED3642BC1775BA1B5B326232 = {isa = PBXBuildFile; fileRef = AA2B5679D10F58780850752D; };
+
+        B0C506E64A8B351D57A1E55D = {isa = PBXBuildFile; fileRef = 634F6455B29265F777C8F2A8; };
+
+
+        AA0000000000000000000005 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "AsaChie.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+
+        AA0000000000000000000001 = {
+            isa = PBXGroup;
+            children = (AA0000000000000000000002, AA0000000000000000000003);
+            sourceTree = "<group>";
+        };
+        AA0000000000000000000002 = {
+            isa = PBXGroup;
+            children = (11C2DA1F2DC1E35A2427DC26, C03628A2D6994DADE8A6AA73, 39322226EEC8A1A708FE4C09, B6DFE7EC12B61BAFD12CE393, BF6091CE472317B7EA2EC479, 8D53F84C20094925EEB69021, DDDCA7C71B2FC32C3D2E33D2, 81B77F5B270FBFC9720C6C88, AA2B5679D10F58780850752D, 634F6455B29265F777C8F2A8, );
+            path = "AsaChie";
+            sourceTree = "<group>";
+        };
+        AA0000000000000000000003 = {
+            isa = PBXGroup;
+            children = (AA0000000000000000000005);
+            name = Products;
+            sourceTree = "<group>";
+        };
+
+        AA000000000000000000000D = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (1ABB48F58208CE51833C9D06, E8E4E1D837C221D0CCF52CE6, 24DE464CF3B43B2378E0951B, C46D9B12D51CE626D8FBEBB3, 770C84A194C0D0AF4846E440, E6BC3C9B2E47D84CD37C63CE, BF4F93DE09253E18B8AF6143, C76CF81ABFC3C37D56B7AAA1, ED3642BC1775BA1B5B326232, );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        AA000000000000000000000E = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (B0C506E64A8B351D57A1E55D, );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        AA000000000000000000000F = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+
+        AA0000000000000000000004 = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = AA000000000000000000000C;
+            buildPhases = (AA000000000000000000000D, AA000000000000000000000E, AA000000000000000000000F);
+            buildRules = ();
+            dependencies = ();
+            name = "AsaChie";
+            productName = "AsaChie";
+            productReference = AA0000000000000000000005;
+            productType = "com.apple.product-type.application";
+        };
+
+        AA0000000000000000000006 = {
+            isa = PBXProject;
+            attributes = {
+                BuildIndependentTargetsInParallel = 1;
+                LastSwiftUpdateCheck = 1540;
+                LastUpgradeCheck = 1540;
+            };
+            buildConfigurationList = AA0000000000000000000009;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = ja;
+            hasScannedForEncodings = 0;
+            knownRegions = (ja, en, Base);
+            mainGroup = AA0000000000000000000001;
+            productRefGroup = AA0000000000000000000003;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (AA0000000000000000000004);
+        };
+
+        AA0000000000000000000007 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                CLANG_ENABLE_MODULES = YES;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                DEBUG_INFORMATION_FORMAT = dwarf;
+                SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+            };
+            name = Debug;
+        };
+        AA0000000000000000000008 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                CLANG_ENABLE_MODULES = YES;
+                SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+                SWIFT_COMPILATION_MODE = wholemodule;
+            };
+            name = Release;
+        };
+        AA0000000000000000000009 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (AA0000000000000000000007, AA0000000000000000000008);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+
+        AA000000000000000000000A = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                DEVELOPMENT_TEAM = 83VGKGSQUH;
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_KEY_CFBundleDisplayName = "朝の知恵袋";
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+                INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+                INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+                INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+                MARKETING_VERSION = 1.0;
+                PRODUCT_BUNDLE_IDENTIFIER = "com.tokyonasu.AsaChie";
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SDKROOT = iphoneos;
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SWIFT_EMIT_LOC_STRINGS = YES;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Debug;
+        };
+        AA000000000000000000000B = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                DEVELOPMENT_TEAM = 83VGKGSQUH;
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_KEY_CFBundleDisplayName = "朝の知恵袋";
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+                INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+                INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+                INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+                MARKETING_VERSION = 1.0;
+                PRODUCT_BUNDLE_IDENTIFIER = "com.tokyonasu.AsaChie";
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SDKROOT = iphoneos;
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SWIFT_EMIT_LOC_STRINGS = YES;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Release;
+        };
+        AA000000000000000000000C = {
+            isa = XCConfigurationList;
+            buildConfigurations = (AA000000000000000000000A, AA000000000000000000000B);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+    };
+    rootObject = AA0000000000000000000006;
+}
